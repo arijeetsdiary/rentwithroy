@@ -51,13 +51,13 @@ window.RWR = {
   /* ---------- PRICING ---------- */
   pricing: {
     gstRate: 0.10,
-    bond: 300,
+    bond: 400,
     headlinePlan: "standard",   // the plan whose price is shown as the "starting rate"
     plans: [
       {
         id: "standard",
         name: "Standard",
-        weekly: 159,
+        weekly: 169,
         termNote: "Week-to-week after a 2-week minimum",
         commitWeeks: 0,
         featured: false,
@@ -72,7 +72,7 @@ window.RWR = {
       {
         id: "monthly",
         name: "Monthly",
-        weekly: 149,
+        weekly: 159,
         termNote: "4-week commitment blocks",
         commitWeeks: 4,         // used to work out the saving shown on the card
         featured: true,
